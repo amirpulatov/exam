@@ -564,6 +564,76 @@ button:hover{
    width: 350px;
    height: auto;
 }
+.p1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 24px;
+    font-weight: 400;
+
+}
+.p2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 19px;
+    font-weight: 400;
+    color: gray;
+}
+.p3{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 19px;
+    font-weight: 400;
+    color: gray; 
+}
+.p4{
+     font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 19px;
+    font-weight: 400;
+    color: gray; 
+}
+.card2{
+    margin-left: 610px;
+    margin-top: -200px;
+}
+.card4{
+    margin-left: 610px;
+    margin-top: -200px; 
+}
+.box7-btn{
+    background-color: #e2b93b;
+    padding: 10px;
+}
+button{
+    background-color: #e2b93b;
+    color: #1a2b45;
+    margin-left: 700px;
+
+}
+button:hover{
+    border: none;
+    background-color: white;
+    color:#1a2b45;
+    
+}
+.box7-title{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 42px;
+    font-weight: 400;
+    text-align: center;
+}
+.cards{
+    margin-left: 90px;
+}
+.box7{
+   background-color: #e0eafb; 
+   width: 123%;
+}
+.ohir{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: gray;
+    text-align: center;
+    line-height: 7px;
+}
+
 
 
 
