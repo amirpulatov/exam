@@ -247,3 +247,128 @@ margin-left: -10px;
 background-color: #f5b800;
 color: #ffffff;
 }
+.about-author{
+    display: block;
+    width: 100%;
+    height: auto;
+    position: relative;
+    z-index: 2;
+}
+.background{
+    position: absolute;
+    left: 100px;
+    bottom: -1680px;
+    z-index: 1;
+}
+
+.about{
+    background-color: #f4f4f2;
+    width: 111%;
+}
+.about-title{
+    color: rgb(5, 5, 89);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 42px;
+    font-weight: 400;
+    margin-left: 700px;
+    margin-top: -600px;
+    position: relative;
+    z-index: 3;
+}
+.about-text{
+    color:rgb(5, 5, 89);
+    margin-left: 700px;
+    margin-top: 30px;
+    position: relative;
+    z-index: 3;
+}
+.option-title{
+    color:rgb(5, 5, 89);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 54px;
+    font-weight: 400;
+    margin-left: 700px;
+    position: relative;
+    z-index: 3;
+}
+.option-text{
+    display: flex;
+    color: rgb(5, 5, 89);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 17px;
+    font-weight: 400;
+    margin-left: 700px;
+    margin-top: -60px;
+    position: relative;
+    z-index: 3;
+}
+.option2-title{
+    color: rgb(5, 5, 89);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 54px;
+    font-weight: 400;
+    margin-left: 880px;
+    margin-top: -115px;
+    position: relative;
+    z-index: 3;
+}
+.option2-text{
+    display: flex;
+    color:rgb(5, 5, 89);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 17px;
+    font-weight: 400;
+    margin-left: 859px;
+    position: relative;
+    z-index: 3;
+}
+.option3-title{
+    color:  rgb(5, 5, 89);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 54px;
+    font-weight: 400;
+    margin-left: 1050px;
+    margin-top: -115px;
+    position: relative;
+    z-index: 3;
+}
+.option3-text{
+    display: flex;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 17px;
+    font-weight: 400;
+    margin-left: 1000px;
+    margin-top: 18px;
+    color:  rgb(5, 5, 89);
+    position: relative;
+    z-index: 3;
+}
+.qr{
+    position: relative;
+    z-index: 3;
+    background-color: rgb(5, 5, 89);
+    margin-left: 680px;
+    margin-top: 50px;
+}
+.qr-title{
+    position: relative;
+    z-index: 3;
+    color: #e2b93b;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-left: 850px;
+    margin-top: -130px;
+}
+.qr-email{
+    position: relative;
+    z-index: 3;
+    color:#B4C7E7;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-left:850px ;
+}
+.qr-phone{
+    position: relative;
+    z-index: 3;
+    color: #B4C7E7;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-left: 850px;
+}
