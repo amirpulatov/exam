@@ -1,0 +1,159 @@
+body{
+    max-width: fit-content;
+    max-height: fit-content;
+    background-color: rgb(5, 5, 89);
+}
+.header{
+    display: flex;
+    width: 26px;
+    height: 25px;
+    margin-top: 50px;
+}
+
+.header-p{
+    color: white;
+    font-family: sans-serif;
+    font-size: 24px;
+    font-weight: 770;
+    margin-left: 25px;
+    margin-top: -1px;
+}
+.icon1{
+    margin-left: 180px;
+    margin-top:-30px;
+}
+.icon2{
+    margin-left: 240px;
+    margin-top: -48.5px;
+}
+.icon3{
+    margin-left: 300px;
+    margin-top: -50px;
+}
+.menu-p1{
+    color: #FFCA42;
+    margin-left: 600px;
+    font-family: sans-serif;
+    margin-top: -30px;
+}
+.menu-p2{
+    color:white;
+    margin-left: 690px;
+    margin-top: -34px;
+    font-family: sans-serif;
+}
+.menu-p3{
+    color:white;
+    margin-left: 770px;
+    margin-top: -34px;
+    font-family: sans-serif;
+}
+.menu-p4{
+    color:white;
+    margin-left: 850px;
+    margin-top: -34px;
+    font-family: sans-serif;
+}
+.mini-icn{
+    margin-left: 970px;
+    margin-top: -34px;
+}
+button{
+    background-color: #FFCA42;
+    border: none;
+    border-radius: 12px;
+    color: rgb(5, 5, 89);
+    padding: 10px ;
+    margin-left: 1100px;
+    margin-top: -70px;
+}
+.box-title{
+    margin-top: 300px;
+    color: white;
+    margin-left: 40px;
+}
+.left{
+    width: 520px;
+}
+.welcome{
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+.dash{
+    display: inline-block;
+    width: 20px;
+    height: 2px;
+    background-color: #facc15;
+    margin-right: 8px;
+}
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 50px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+.desc{
+    font-size: 14px;
+    line-height: 1.6;
+    color: #cbd5e1;
+    margin-bottom: 30px;
+}
+.buttons{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 45px;
+}
+.btn-yellow{
+    background-color: #facc15;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: -300px;
+}
+.btn-read{
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 19px;
+    font-weight: 400;
+    margin-left: 300px;
+    text-decoration: underline;
+}
+
+.stats{
+    display: flex;
+    gap: 35px;
+}
+.stat{
+    position: relative;
+    padding-left: 14px;
+    font-size: 14px;
+}
+.dot{
+    position: absolute;
+    left: 0;
+    top: 6px;
+    width: 7px;
+    height: 7px;
+    background-color: #facc15;
+    border-radius: 50%;
+}
+.stat-title{
+    font-weight: bold;
+}
+.stat-val{
+    font-family: 11px;
+    color: #94a3b8;
+}
+.book-img{
+    margin-left: 600px;
+    margin-top: -400px;
+}
+.left{
+    margin-top: 100px;
+}
