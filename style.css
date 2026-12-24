@@ -372,3 +372,92 @@ color: #ffffff;
     font-family: Georgia, 'Times New Roman', Times, serif;
     margin-left: 850px;
 }
+.box4{
+    background-color: white;
+    margin-top: 146px;
+    width: 123%;
+}
+.box4-title{
+    color: rgb(5, 5, 89);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 42px;
+    font-weight: 400;
+    text-align: center;
+    text-decoration: underline;
+}
+.amazen-title{
+    color: rgb(5, 5, 89);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 24px;
+    font-weight: 400;
+    margin-left: 15px;
+    margin-top: -15px;
+}
+.amazen-text{
+    color:gray;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 18px;
+    margin-top: -15px;
+}
+.megan{
+    margin-left: 300px;
+    margin-top: -220px;
+}
+.megan-title{
+    color: rgb(5, 5, 89);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 24px;
+    font-weight: 400;
+    margin-left: 320px;
+    margin-top: -15px;
+}
+.megan-text{
+    color: gray;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px;
+    font-weight: 400;
+    margin-left: 300px;
+    margin-top: -15px;
+}
+.megank{
+    margin-left: 600px;
+    margin-top: -220px;
+}
+.megank-title{
+    color: rgb(5, 5, 89);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 24px;
+    font-weight: 400;
+    margin-left: 650px;
+    margin-top: -15px;
+}
+.megank-text{
+    color: gray;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px;
+    font-weight: 400;
+    margin-left: 600px;
+    margin-top: -15px;
+}
+.urban{
+    margin-left: 880px;
+    margin-top: -210px;
+}
+.urban-title{
+    color: rgb(5, 5, 89);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 24px;
+    font-weight: 400;
+    margin-left: 910px;
+    margin-top: -19px;
+}
+.urban-text{
+    color: gray;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+     font-size: 15px;
+    font-weight: 400;
+    margin-left: 910px;
+    margin-top: -19px;
+}
