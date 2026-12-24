@@ -78,7 +78,7 @@ button:hover{
     color: white;
     margin-left: 40px;
 }
-.left{
+.left1{
     width: 520px;
 }
 .welcome{
@@ -633,7 +633,114 @@ button:hover{
     text-align: center;
     line-height: 7px;
 }
+.left2 {
+  width: 35%;
+}
 
+.left h1 {
+  color: #3d4e5e;
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 34px;
+  margin: 0 0 20px 0;
+  line-height: 1.2;
+}
 
+.line {
+  width: 40px;
+  height: 2px;
+  background-color: #f5a623;
+  margin-bottom: 20px;
+}
 
+.left2 p {
+  color: #777777;
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0 0 20px 0;
+}
 
+.stars-big {
+  color: #f5a623;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+.right{
+    margin-left: 400p;
+  
+}
+.rating-text {
+  margin-top: 0;
+  font-size: 12px;
+}
+.box8{
+    margin-top: -34px;
+    background-color:white;
+    width: 123%;
+}
+.right {
+  margin-left: 700px;
+  margin-top: -300px;
+
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.card {
+  background-color: #254b69;
+  color: #ffffff;
+  padding: 25px;
+  width: 290px;
+  box-sizing: border-box;
+}
+
+.card-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.card-top img {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+}
+
+.name {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 0 0 6px 0;
+}
+
+.stars {
+  color: #f5a623;
+  font-size: 14px;
+  margin: 0;
+}
+
+.quote {
+  font-size: 15px;
+  font-weight: bold;
+  margin: 0 0 12px 0;
+}
+
+.text {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #d1dce5;
+  margin: 0;
+}
+.card3{
+    margin-top: -300px;
+  background-color: #254b69;
+  color: #ffffff;
+  padding: 25px;
+  width: 290px;
+  box-sizing: border-box;
+  margin-left:300px ;
+}
