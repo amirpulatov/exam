@@ -461,3 +461,43 @@ color: #ffffff;
     margin-left: 910px;
     margin-top: -19px;
 }
+.box5{
+    margin-top: 160px;
+}
+.box5-title{
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 45px;
+    font-weight: 400;
+    margin-left: 20px;
+}
+.box5-text{
+    color: #B4C7E7;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 19px;
+    font-weight: 400;
+    margin-left: 20px;
+    margin-top: -20px;
+}
+.box5-img{
+    width: 300px;
+    height: 300px;
+    margin-left: 600px;
+    margin-top: -180px;
+}
+.box5-btn{
+    margin-left: 20px;
+    margin-top: 20px;
+    padding: 10px 20px;
+    display: inline-block;
+}
+button{
+    background-color: transparent;
+    border: 1px solid #e2b93b;
+    color: white;
+}
+button:hover{
+    background-color: #e2b93b;
+    color: #1a2b45;
+    cursor: pointer;
+}
