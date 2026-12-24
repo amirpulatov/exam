@@ -2,12 +2,15 @@ body{
     max-width: fit-content;
     max-height: fit-content;
     background-color: rgb(5, 5, 89);
+
 }
 .header{
     display: flex;
     width: 26px;
     height: 25px;
     margin-top: 50px;
+   
+
 }
 
 .header-p{
@@ -501,3 +504,66 @@ button:hover{
     color: #1a2b45;
     cursor: pointer;
 }
+.box6{
+    background-color: white;
+    padding: 70px 80px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+    width: 123%;
+}
+.box6-title{
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 42px;
+    font-weight: 400;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.box6-text1{
+    background-color: #B4C7E7;
+    width: fit-content;
+}
+.box6-p1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px;
+    font-weight: 400;
+}
+.box6-text2{
+    background-color: #B4C7E7;
+    width: fit-content;
+    margin-left: 220px;
+    margin-top: -130px;
+}
+.box6-p2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px;
+    font-weight: 400;
+}
+.box6-p3{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px;
+    font-weight: 400;
+}
+.box6-text3{
+    background-color: #B4C7E7;
+    width: fit-content;
+}
+.box6-text4{
+    background-color: #B4C7E7;
+    width: fit-content;
+    margin-left: 220px;
+    margin-top: -150px;
+}
+.box6-p4{
+     font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px;
+    font-weight: 400;
+}
+.box6-img{
+   margin-left: 500px;
+   margin-top: -300px;
+   width: 350px;
+   height: auto;
+}
+
+
+
