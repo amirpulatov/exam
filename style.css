@@ -808,3 +808,34 @@ button:hover{
 .miniminibox2{
     padding: 10px 20px;
 }
+.glavbox{
+    background-color: #FFCA42;
+    max-width: 1000px;
+    margin: auto;
+    padding: 50px 100px;
+    box-shadow: 0 0 10px grey;
+}
+.email2{
+    display: flex;
+    gap: 10px;
+    width: 900px;
+    justify-content: center;
+    margin: auto;
+    margin-top: 50px;
+}
+.email22{
+    background-color: white;
+    color: #B4C7E7;
+    width: 700px;
+    padding: 3px 20px;
+}
+.email33{
+    background-color: #1B3764;
+    color: white;
+    width: 250px;
+    display: flex;
+    justify-content: center;
+}
+.box11{
+    margin-top: 100px;
+}
