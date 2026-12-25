@@ -1,8 +1,11 @@
-body{
+.main{
     max-width: fit-content;
     max-height: fit-content;
     background-color: rgb(5, 5, 89);
-
+    margin-top: -50px;
+}
+body{
+    overflow-x: hidden;
 }
 .header{
     display: flex;
@@ -674,7 +677,7 @@ button:hover{
   font-size: 12px;
 }
 .box8{
-    margin-top: -34px;
+
     background-color:white;
     width: 123%;
 }
@@ -743,4 +746,65 @@ button:hover{
   width: 290px;
   box-sizing: border-box;
   margin-left:300px ;
+}
+.box9{
+    background-color: #B4C7E7;
+    height: 600px;
+}
+.box9-title{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 42px;
+    font-weight: 400;
+    text-align: center;
+}
+.img1-p1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 24px;
+    font-weight: 400;
+}
+.img1-p2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 19px;
+    font-weight: 400;
+}
+.img1-p3{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 19px;
+    font-weight: 400;
+    margin-top: -10px;
+}
+.img1-p4{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 16px;
+    font-weight: 400;
+    margin-left: 200px;
+    margin-top: -50px;
+}
+.main{
+    max-width: 1500px;
+}
+.box10_1{
+    background-color: #F4F8FF;
+    height: 120vh;
+    padding-bottom: 50px;
+}
+.box10_2{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.box10{
+    width: 28%;
+}
+.txt1{
+    display: flex;
+    justify-content: space-between;
+    font-size: 19px;
+    color: #0b1d33;
+}
+.miniminibox1{
+    background-color: white;
+}
+.miniminibox2{
+    padding: 10px 20px;
 }
